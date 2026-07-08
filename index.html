@@ -23,6 +23,8 @@
   <link rel="stylesheet" href="base.css">
   <!-- このプロジェクト専用の見た目 -->
   <link rel="stylesheet" href="theme.css">
+  <!-- Instagram連携セクションの土台 -->
+  <link rel="stylesheet" href="instagram.css">
 </head>
 <body>
   <a class="skip-link" href="#main">本文へスキップ</a>
@@ -134,6 +136,31 @@
       </div>
     </section>
 
+    <!-- ===== Instagram（実際の投稿を埋め込み） =====
+         ① 導線ボタンはナビ・ヒーロー・CTAに既設。ここは② 実投稿の埋め込み。
+         投稿URLは店から受領（?img_index= 等のパラメータは外した正規URL）。
+         embed.js は instagram.js が画面に近づいてから遅延読み込みする。
+         ③【オプション：最新投稿の自動表示】受注店が希望すれば、無料ウィジェット
+            （SnapWidget 等）のコードを .ig-embeds の代わりに設置して自動更新化できる。
+            条件＝公開＋ビジネスアカウント＋店側のFacebook連携。詳細は
+            Obsidian: Knowledge/instagram-lp-integration.md 参照。 -->
+    <section id="instagram" class="section" aria-labelledby="ig-title">
+      <div class="container">
+        <p class="kicker kicker--center">INSTAGRAM</p>
+        <h2 class="sec-title" id="ig-title">＠lulu_patisserie_2024</h2>
+        <p class="sec-sub">新作ケーキや焼き上がりは、インスタで毎日更新中。</p>
+        <div class="ig-embeds">
+          <blockquote class="instagram-media" data-instgrm-captioned
+            data-instgrm-permalink="https://www.instagram.com/p/DKWX4KuToad/" data-instgrm-version="14"></blockquote>
+          <blockquote class="instagram-media" data-instgrm-captioned
+            data-instgrm-permalink="https://www.instagram.com/p/DUp1rWnk0Sv/" data-instgrm-version="14"></blockquote>
+        </div>
+        <div class="ig-actions" style="justify-content:center">
+          <a class="btn" href="https://www.instagram.com/lulu_patisserie_2024/" target="_blank" rel="noopener">Instagramをフォロー</a>
+        </div>
+      </div>
+    </section>
+
     <!-- ===== 人気の理由（信頼要素） ===== -->
     <section class="section proof">
       <div class="container">
@@ -224,5 +251,6 @@
   </footer>
 
   <script src="nav.js"></script>
+  <script src="instagram.js" defer></script>
 </body>
 </html>
